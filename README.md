@@ -7,6 +7,15 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
+## Screenshort 
+![Screenshot 2025-11-17 132332](https://github.com/user-attachments/assets/fc7cc85b-8e66-4ae9-8f31-661c4014d28b)
+![Screenshot 2025-11-17 132405](https://github.com/user-attachments/assets/a5196316-292a-4fa1-865f-2be14f5ee50a)
+![Screenshot 2025-11-17 133345](https://github.com/user-attachments/assets/85cefa0b-b167-4759-b7ed-60d8dfcdb7e3)
+![Screenshot 2025-11-17 145702](https://github.com/user-attachments/assets/a8ab76f0-da46-4fbd-a481-a9796d5b69cf)
+![Screenshot 2025-11-17 145712](https://github.com/user-attachments/assets/50f11d35-5868-4d3e-be10-f8b91822918f)
+![Screenshot 2025-11-17 152242](https://github.com/user-attachments/assets/f9481f2f-389e-4712-ab82-4cdc8298a768)
+
+
 ## About Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
